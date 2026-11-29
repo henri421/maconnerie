@@ -15,6 +15,7 @@ import {
 } from 'aedificium-ui';
 import { dessinMur } from './dessin';
 import { lireSaisie, relire, saisieParDefaut, serialiser, T, tableauDe, verifier, type Calcul, type Resultat, type Saisie } from './form';
+import { classeurDuCalcul, fichierExcel, TYPE_XLSX } from './excel';
 import { noteDuCalcul } from './note';
 import { messageDErreur, verdictsHtml, voletsHtml } from './vue';
 import './style.css';
@@ -171,6 +172,16 @@ document.addEventListener('click', (ev) => {
     // PDF construit au clic ; en cas d'echec, la note HTML prend le relais.
     if (action === 'exporter-note-pdf') void telechargerNotePdf('maconnerie-note.pdf', noteCalc, '').catch(() => ouvrirOuTelecharger('maconnerie-note.html', noteDeCalculHtml(noteCalc)));
     else ouvrirOuTelecharger('maconnerie-note.html', noteDeCalculHtml(noteCalc));
+  } else if (action === 'exporter-excel') {
+    const f = fichierExcel(
+      classeurDuCalcul(dernier.calcul, dernier.resultat, {
+        titre: exige<HTMLElement>('header h1').textContent ?? 'maconnerie',
+        projet: champProjet.value,
+        element: champElement.value,
+        date: new Date().toISOString().slice(0, 10),
+      }),
+    );
+    telecharger(f.nom, f.octets, TYPE_XLSX);
   } else if (action === 'exporter-dessin') {
     telecharger('maconnerie-mur.svg', svgAutonome(dessinMur(dernier.calcul, dernier.resultat, optionsDessin()), ''), 'image/svg+xml;charset=utf-8');
   }
