@@ -5,12 +5,16 @@
  * resistances. Aucune dependance au DOM.
  */
 
+import { en1990Recommande } from 'combinaisons-actions';
+
 export type Famille = 'terre-cuite' | 'silico' | 'beton' | 'cellulaire' | 'reconstituee' | 'naturelle';
 export type Mortier = 'courant' | 'mince' | 'allege-600' | 'allege-800';
 export type Groupe = 1 | 2 | 3 | 4;
 
-export const GAMMA_G = 1.35;
-export const GAMMA_Q = 1.5;
+// Coefficients de l'EN 1990, tableau A1.2(B), expression (6.10) : moteur d'actions commun (fiche V0).
+const JEU_B = en1990Recommande().jeuB;
+export const GAMMA_G = JEU_B.gammaGSup.valeur;
+export const GAMMA_Q = JEU_B.gammaQ.valeur;
 export const ELANCEMENT_MAX = 27;
 
 export interface Tableau {
