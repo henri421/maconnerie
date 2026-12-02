@@ -31,66 +31,66 @@
           <p data-role="erreur" class="erreur" role="alert" hidden></p>
 <fieldset>
 <legend>Wall</legend>
-<label class="ligne"><span>Thickness t (m)</span><input type="text" inputmode="decimal" data-champ="t" /></label>
-<label class="ligne"><span>Clear height h (m)</span><input type="text" inputmode="decimal" data-champ="h" /></label>
-<label class="ligne"><span>Length L (m)</span><input type="text" inputmode="decimal" data-champ="L" /></label>
-<label class="ligne"><span>Unit weight (kN/m³)</span><input type="text" inputmode="decimal" data-champ="poids" /></label>
-<label class="ligne"><span>Top and bottom</span><select data-champ="appuis"><option value="dalle">RC slab: ρ₂ = 0.75</option><option value="bois">Timber floor: ρ₂ = 1.00</option></select></label>
-<label class="ligne"><span>Stiffened vertical edges</span><select data-champ="bordsVerticaux"><option value="0">0 (ρ₂)</option><option value="1">1 (ρ₃)</option><option value="2">2 (ρ₄)</option></select></label>
+<label class="ligne"><span data-aide="t">Thickness t (m)</span><input type="text" inputmode="decimal" data-champ="t" /></label>
+<label class="ligne"><span data-aide="h">Clear height h (m)</span><input type="text" inputmode="decimal" data-champ="h" /></label>
+<label class="ligne"><span data-aide="L">Length L (m)</span><input type="text" inputmode="decimal" data-champ="L" /></label>
+<label class="ligne"><span data-aide="poids">Unit weight (kN/m³)</span><input type="text" inputmode="decimal" data-champ="poids" /></label>
+<label class="ligne"><span data-aide="appuis">Top and bottom</span><select data-champ="appuis"><option value="dalle">RC slab: ρ₂ = 0.75</option><option value="bois">Timber floor: ρ₂ = 1.00</option></select></label>
+<label class="ligne"><span data-aide="bordsVerticaux">Stiffened vertical edges</span><select data-champ="bordsVerticaux"><option value="0">0 (ρ₂)</option><option value="1">1 (ρ₃)</option><option value="2">2 (ρ₄)</option></select></label>
 </fieldset>
 <fieldset>
 <legend>Materials</legend>
-<label class="ligne"><span>Unit</span><select data-champ="famille"><option value="terre-cuite">Clay</option><option value="silico">Calcium silicate</option><option value="beton">Aggregate concrete</option><option value="cellulaire">Autoclaved aerated concrete</option><option value="reconstituee">Manufactured stone</option><option value="naturelle">Natural stone</option></select></label>
-<label class="ligne"><span>Group</span><select data-champ="groupe"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
-<label class="ligne"><span>Normalised f<sub>b</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fb" /></label>
-<label class="ligne"><span>Mortar</span><select data-champ="mortier"><option value="courant">General purpose</option><option value="mince">Thin layer</option><option value="allege-600">Lightweight 600–800 kg/m³</option><option value="allege-800">Lightweight 800–1300 kg/m³</option></select></label>
-<label class="ligne"><span>f<sub>m</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fm" /></label>
-<label class="case"><input type="checkbox" data-champ="jointsRemplis" /> <span>Filled perpends</span></label>
-<label class="case"><input type="checkbox" data-champ="jointLongitudinal" /> <span>Longitudinal joint (K × 0.8)</span></label>
-<label class="case" data-si-cellulaire><input type="checkbox" data-champ="cellulaireLeger" /> <span>Dry density &lt; 400 kg/m³ (f<sub>xk2</sub>, 3.6.3)</span></label>
+<label class="ligne"><span data-aide="famille">Unit</span><select data-champ="famille"><option value="terre-cuite">Clay</option><option value="silico">Calcium silicate</option><option value="beton">Aggregate concrete</option><option value="cellulaire">Autoclaved aerated concrete</option><option value="reconstituee">Manufactured stone</option><option value="naturelle">Natural stone</option></select></label>
+<label class="ligne"><span data-aide="groupe">Group</span><select data-champ="groupe"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option></select></label>
+<label class="ligne"><span data-aide="fb">Normalised f<sub>b</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fb" /></label>
+<label class="ligne"><span data-aide="mortier">Mortar</span><select data-champ="mortier"><option value="courant">General purpose</option><option value="mince">Thin layer</option><option value="allege-600">Lightweight 600–800 kg/m³</option><option value="allege-800">Lightweight 800–1300 kg/m³</option></select></label>
+<label class="ligne"><span data-aide="fm">f<sub>m</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fm" /></label>
+<label class="case"><input type="checkbox" data-champ="jointsRemplis" /> <span data-aide="jointsRemplis">Filled perpends</span></label>
+<label class="case"><input type="checkbox" data-champ="jointLongitudinal" /> <span data-aide="jointLongitudinal">Longitudinal joint (K × 0.8)</span></label>
+<label class="case" data-si-cellulaire><input type="checkbox" data-champ="cellulaireLeger" /> <span data-aide="cellulaireLeger">Dry density &lt; 400 kg/m³ (f<sub>xk2</sub>, 3.6.3)</span></label>
 <p class="source">Empty fields: value from the standard, shown greyed.</p>
-<label class="ligne"><span>K</span><input type="text" inputmode="decimal" data-champ="K" /></label>
-<label class="ligne"><span>α</span><input type="text" inputmode="decimal" data-champ="alpha" /></label>
-<label class="ligne"><span>β</span><input type="text" inputmode="decimal" data-champ="beta" /></label>
-<label class="ligne"><span>f<sub>vk0</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fvk0" /></label>
-<label class="ligne"><span>f<sub>xk1</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fxk1" /></label>
-<label class="ligne"><span>f<sub>xk2</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fxk2" /></label>
-<label class="ligne"><span>γ<sub>M</sub></span><input type="text" inputmode="decimal" data-champ="gammaM" /></label>
+<label class="ligne"><span data-aide="K">K</span><input type="text" inputmode="decimal" data-champ="K" /></label>
+<label class="ligne"><span data-aide="alpha">α</span><input type="text" inputmode="decimal" data-champ="alpha" /></label>
+<label class="ligne"><span data-aide="beta">β</span><input type="text" inputmode="decimal" data-champ="beta" /></label>
+<label class="ligne"><span data-aide="fvk0">f<sub>vk0</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fvk0" /></label>
+<label class="ligne"><span data-aide="fxk1">f<sub>xk1</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fxk1" /></label>
+<label class="ligne"><span data-aide="fxk2">f<sub>xk2</sub> (N/mm²)</span><input type="text" inputmode="decimal" data-champ="fxk2" /></label>
+<label class="ligne"><span data-aide="gammaM">γ<sub>M</sub></span><input type="text" inputmode="decimal" data-champ="gammaM" /></label>
 <p class="source">Default: class 3, category I, designed mortar (2.4.3). To be set from the National Annex.</p>
-<label class="ligne"><span>φ<sub>∞</sub></span><input type="text" inputmode="decimal" data-champ="phi" /></label>
-<label class="ligne"><span>E / f<sub>k</sub></span><input type="text" inputmode="decimal" data-champ="KE" /></label>
-<label class="ligne"><span>λ<sub>c</sub></span><input type="text" inputmode="decimal" data-champ="lambdaC" /></label>
+<label class="ligne"><span data-aide="phi">φ<sub>∞</sub></span><input type="text" inputmode="decimal" data-champ="phi" /></label>
+<label class="ligne"><span data-aide="KE">E / f<sub>k</sub></span><input type="text" inputmode="decimal" data-champ="KE" /></label>
+<label class="ligne"><span data-aide="lambdaC">λ<sub>c</sub></span><input type="text" inputmode="decimal" data-champ="lambdaC" /></label>
 </fieldset>
 <fieldset>
 <legend>Loads at top</legend>
-<label class="ligne"><span>N<sub>G</sub> (kN/m)</span><input type="text" inputmode="decimal" data-champ="NG" /></label>
-<label class="ligne"><span>N<sub>Q</sub> (kN/m)</span><input type="text" inputmode="decimal" data-champ="NQ" /></label>
-<label class="ligne"><span>Top eccentricity (mm)</span><input type="text" inputmode="decimal" data-champ="eTete" /></label>
-<label class="ligne"><span>Bottom eccentricity (mm)</span><input type="text" inputmode="decimal" data-champ="ePied" /></label>
+<label class="ligne"><span data-aide="NG">N<sub>G</sub> (kN/m)</span><input type="text" inputmode="decimal" data-champ="NG" /></label>
+<label class="ligne"><span data-aide="NQ">N<sub>Q</sub> (kN/m)</span><input type="text" inputmode="decimal" data-champ="NQ" /></label>
+<label class="ligne"><span data-aide="eTete">Top eccentricity (mm)</span><input type="text" inputmode="decimal" data-champ="eTete" /></label>
+<label class="ligne"><span data-aide="ePied">Bottom eccentricity (mm)</span><input type="text" inputmode="decimal" data-champ="ePied" /></label>
 <p class="source">Self-weight added by the tool. ULS: 1.35 G + 1.5 Q. Eccentricities signed in one reference.</p>
 </fieldset>
 <fieldset>
 <legend>Concentrated load</legend>
-<label class="ligne"><span>N<sub>Edc</sub> (kN), 0 if none</span><input type="text" inputmode="decimal" data-champ="Nc" /></label>
-<label class="ligne"><span>Bearing length (m)</span><input type="text" inputmode="decimal" data-champ="ac" /></label>
-<label class="ligne"><span>Bearing width (m)</span><input type="text" inputmode="decimal" data-champ="bc" /></label>
-<label class="ligne"><span>a₁ to the end (m)</span><input type="text" inputmode="decimal" data-champ="a1" /></label>
-<label class="ligne"><span>h<sub>c</sub> (m)</span><input type="text" inputmode="decimal" data-champ="hc" /></label>
-<label class="ligne"><span>Eccentricity (mm)</span><input type="text" inputmode="decimal" data-champ="ec" /></label>
+<label class="ligne"><span data-aide="Nc">N<sub>Edc</sub> (kN), 0 if none</span><input type="text" inputmode="decimal" data-champ="Nc" /></label>
+<label class="ligne"><span data-aide="ac">Bearing length (m)</span><input type="text" inputmode="decimal" data-champ="ac" /></label>
+<label class="ligne"><span data-aide="bc">Bearing width (m)</span><input type="text" inputmode="decimal" data-champ="bc" /></label>
+<label class="ligne"><span data-aide="a1">a₁ to the end (m)</span><input type="text" inputmode="decimal" data-champ="a1" /></label>
+<label class="ligne"><span data-aide="hc">h<sub>c</sub> (m)</span><input type="text" inputmode="decimal" data-champ="hc" /></label>
+<label class="ligne"><span data-aide="ec">Eccentricity (mm)</span><input type="text" inputmode="decimal" data-champ="ec" /></label>
 </fieldset>
 <fieldset>
 <legend>Bracing</legend>
-<label class="ligne"><span>V<sub>Ed</sub> (kN), 0 if none</span><input type="text" inputmode="decimal" data-champ="V" /></label>
-<label class="ligne"><span>Lever arm (m)</span><input type="text" inputmode="decimal" data-champ="bras" /></label>
+<label class="ligne"><span data-aide="V">V<sub>Ed</sub> (kN), 0 if none</span><input type="text" inputmode="decimal" data-champ="V" /></label>
+<label class="ligne"><span data-aide="bras">Lever arm (m)</span><input type="text" inputmode="decimal" data-champ="bras" /></label>
 </fieldset>
 <fieldset>
 <legend>Lateral load</legend>
-<label class="ligne"><span>w<sub>k</sub> (kN/m²), 0 if none</span><input type="text" inputmode="decimal" data-champ="wk" /></label>
-<label class="ligne"><span>Panel supports</span><select data-champ="appuisLat"><option value="2">Top and bottom only</option><option value="3">3 edges</option><option value="4">4 edges</option></select></label>
-<label class="ligne" data-si-panneau><span>α₂ (annex E)</span><input type="text" inputmode="decimal" data-champ="alpha2" /></label>
+<label class="ligne"><span data-aide="wk">w<sub>k</sub> (kN/m²), 0 if none</span><input type="text" inputmode="decimal" data-champ="wk" /></label>
+<label class="ligne"><span data-aide="appuisLat">Panel supports</span><select data-champ="appuisLat"><option value="2">Top and bottom only</option><option value="3">3 edges</option><option value="4">4 edges</option></select></label>
+<label class="ligne" data-si-panneau><span data-aide="alpha2">α₂ (annex E)</span><input type="text" inputmode="decimal" data-champ="alpha2" /></label>
 <p class="source" data-si-panneau data-role="aide-alpha"></p>
-<label class="case"><input type="checkbox" data-champ="cumulVent" /> <span>Add e<sub>hm</sub> to the vertical load (6.4.2)</span></label>
-<label class="ligne"><span>Wind ψ<sub>0</sub></span><input type="text" inputmode="decimal" data-champ="psi0" /></label>
+<label class="case"><input type="checkbox" data-champ="cumulVent" /> <span data-aide="cumulVent">Add e<sub>hm</sub> to the vertical load (6.4.2)</span></label>
+<label class="ligne"><span data-aide="psi0">Wind ψ<sub>0</sub></span><input type="text" inputmode="decimal" data-champ="psi0" /></label>
 </fieldset>
 <fieldset>
 <legend>Title block</legend>
